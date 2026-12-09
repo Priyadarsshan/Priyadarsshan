@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Software Developer | Data Analyst
+Undergraduate | Data Analyst
 
 
 ## 🌐 Socials:
